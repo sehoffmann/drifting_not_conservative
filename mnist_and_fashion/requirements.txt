@@ -1,0 +1,15 @@
+# Core training dependencies
+dmlcloud==0.5.1
+torch~=2.6
+torchvision
+torchmetrics~=1.7
+scipy
+matplotlib
+wandb
+tqdm
+einops
+pytorch_lightning
+
+# Evaluation (FID / IS / P&R via Inception-V3 — requires CUDA)
+tensorflow[and-cuda]>=2.0
+requests
